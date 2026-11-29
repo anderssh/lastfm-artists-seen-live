@@ -28,7 +28,7 @@ Avenged Sevenfold              | 14   | 323
 Circus Maximus                 | 15   | 293      
 Greta Van Fleet                | 18   | 241      
 Honningbarna                   | 19   | 237      
-Mastodon                       | 22   | 216      
+Mastodon                       | 22   | 217      
 Tool                           | 23   | 212      
 Slipknot                       | 24   | 210      
 The Dogs                       | 25   | 205      
@@ -106,9 +106,9 @@ Iron Maiden                    | 92   | 85
 Devin Townsend Project         | 93   | 84       
 Bokassa                        | 95   | 82       
 The Undertones                 | 96   | 82       
-The Rolling Stones             | 97   | 81       
-trass                          | 98   | 81       
-Barnesprell                    | 99   | 80       
+Barnesprell                    | 97   | 81       
+The Rolling Stones             | 98   | 81       
+trass                          | 99   | 81       
 Rival Sons                     | 100  | 80       
 
 ## Inactive top 100 artists not seen live (9)
