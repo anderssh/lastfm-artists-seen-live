@@ -57,14 +57,14 @@ Maktkamp                       | 79   | 98
 Turbonegro                     | 83   | 95       
 Soilwork                       | 88   | 89       
 Children of Bodom              | 91   | 86       
-Fit for an Autopsy             | 94   | 83       
+Fit for an Autopsy             | 95   | 83       
 
 ## Active top 100 artists not seen live (47)
 
 Name                           | Rank | PlayCount
 ------------------------------ | ---- | ---------
 Thorbjørn Egner                | 2    | 1007     
-Moron Police                   | 16   | 264      
+Moron Police                   | 16   | 273      
 Nospūn                         | 17   | 253      
 Jean-Luc Ponty                 | 20   | 228      
 Trivium                        | 26   | 202      
@@ -104,11 +104,11 @@ Bill Withers                   | 89   | 88
 Thulsa Doom                    | 90   | 87       
 Iron Maiden                    | 92   | 85       
 Devin Townsend Project         | 93   | 84       
-Bokassa                        | 95   | 82       
-The Undertones                 | 96   | 82       
-Barnesprell                    | 97   | 81       
-The Rolling Stones             | 98   | 81       
-trass                          | 99   | 81       
+trass                          | 94   | 84       
+Bokassa                        | 96   | 82       
+The Undertones                 | 97   | 82       
+Barnesprell                    | 98   | 81       
+The Rolling Stones             | 99   | 81       
 Rival Sons                     | 100  | 80       
 
 ## Inactive top 100 artists not seen live (9)
