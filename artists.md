@@ -109,7 +109,7 @@ Bokassa                        | 96   | 82
 The Undertones                 | 97   | 82       
 Barnesprell                    | 98   | 81       
 The Rolling Stones             | 99   | 81       
-Rival Sons                     | 100  | 80       
+Dirty Oppland                  | 100  | 80       
 
 ## Inactive top 100 artists not seen live (9)
 
