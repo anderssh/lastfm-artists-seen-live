@@ -55,9 +55,9 @@ Volbeat                        | 74   | 112
 Oslo Ess                       | 76   | 107      
 Maktkamp                       | 80   | 98       
 Turbonegro                     | 84   | 95       
-Soilwork                       | 88   | 89       
-Children of Bodom              | 91   | 86       
-Fit for an Autopsy             | 95   | 83       
+Soilwork                       | 89   | 89       
+Children of Bodom              | 92   | 86       
+Fit for an Autopsy             | 96   | 83       
 
 ## Active top 100 artists not seen live (47)
 
@@ -99,17 +99,17 @@ D-A-D                          | 82   | 95
 The Black Keys                 | 83   | 95       
 VOLA                           | 85   | 93       
 Meshuggah                      | 86   | 90       
-Elton John                     | 87   | 89       
-Bill Withers                   | 89   | 88       
-Thulsa Doom                    | 90   | 87       
-Iron Maiden                    | 92   | 86       
-Devin Townsend Project         | 93   | 84       
-trass                          | 94   | 84       
-Bokassa                        | 96   | 82       
-The Undertones                 | 97   | 82       
-Barnesprell                    | 98   | 81       
-The Rolling Stones             | 99   | 81       
-Dirty Oppland                  | 100  | 80       
+Dirty Oppland                  | 87   | 89       
+Elton John                     | 88   | 89       
+Bill Withers                   | 90   | 88       
+Thulsa Doom                    | 91   | 87       
+Iron Maiden                    | 93   | 86       
+Devin Townsend Project         | 94   | 84       
+trass                          | 95   | 84       
+Bokassa                        | 97   | 82       
+The Undertones                 | 98   | 82       
+Barnesprell                    | 99   | 81       
+The Rolling Stones             | 100  | 81       
 
 ## Inactive top 100 artists not seen live (9)
 
