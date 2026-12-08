@@ -122,5 +122,5 @@ Daft Punk                    | 32   | 192
 Creedence Clearwater Revival | 53   | 133      
 Hall & Oates                 | 58   | 131      
 Led Zeppelin                 | 65   | 122      
-Dire Straits                 | 73   | 112      
+Dire Straits                 | 73   | 113      
 The Beatles                  | 78   | 103      
