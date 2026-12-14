@@ -98,9 +98,9 @@ SikTh                          | 81   | 98
 D-A-D                          | 82   | 95       
 The Black Keys                 | 83   | 95       
 VOLA                           | 85   | 93       
-Meshuggah                      | 86   | 90       
-Dirty Oppland                  | 87   | 89       
-Elton John                     | 88   | 89       
+Elton John                     | 86   | 90       
+Meshuggah                      | 87   | 90       
+Dirty Oppland                  | 88   | 89       
 Bill Withers                   | 90   | 88       
 Thulsa Doom                    | 91   | 87       
 Iron Maiden                    | 93   | 86       
