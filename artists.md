@@ -55,7 +55,7 @@ Volbeat                        | 74   | 112
 Oslo Ess                       | 76   | 107      
 Maktkamp                       | 80   | 98       
 Turbonegro                     | 84   | 95       
-Soilwork                       | 89   | 89       
+Soilwork                       | 88   | 90       
 Children of Bodom              | 92   | 86       
 Fit for an Autopsy             | 96   | 83       
 
@@ -69,8 +69,8 @@ Nospūn                         | 17   | 253
 Jean-Luc Ponty                 | 20   | 228      
 Trivium                        | 26   | 202      
 John Mayer                     | 28   | 199      
-Lars Vaular                    | 29   | 196      
-All That Remains               | 30   | 195      
+All That Remains               | 29   | 196      
+Lars Vaular                    | 30   | 196      
 Linkin Park                    | 31   | 194      
 The Offspring                  | 34   | 176      
 The Halo Effect                | 35   | 169      
@@ -100,7 +100,7 @@ The Black Keys                 | 83   | 95
 VOLA                           | 85   | 93       
 Elton John                     | 86   | 90       
 Meshuggah                      | 87   | 90       
-Dirty Oppland                  | 88   | 89       
+Dirty Oppland                  | 89   | 89       
 Bill Withers                   | 90   | 88       
 Thulsa Doom                    | 91   | 87       
 Iron Maiden                    | 93   | 86       
