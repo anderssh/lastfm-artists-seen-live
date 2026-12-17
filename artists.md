@@ -14,7 +14,7 @@ Last.fm user: [anderssh93](https://www.last.fm/user/anderssh93)
 
 Name                           | Rank | PlayCount
 ------------------------------ | ---- | ---------
-Dream Theater                  | 1    | 1024     
+Dream Theater                  | 1    | 1025     
 AC/DC                          | 3    | 851      
 Metallica                      | 4    | 472      
 Spidergawd                     | 5    | 455      
@@ -25,7 +25,7 @@ Haken                          | 11   | 374
 Ghost                          | 12   | 360      
 Skálmöld                       | 13   | 355      
 Avenged Sevenfold              | 14   | 323      
-Circus Maximus                 | 15   | 293      
+Circus Maximus                 | 15   | 302      
 Greta Van Fleet                | 18   | 241      
 Honningbarna                   | 19   | 237      
 Mastodon                       | 22   | 217      
@@ -65,7 +65,7 @@ Name                           | Rank | PlayCount
 ------------------------------ | ---- | ---------
 Thorbjørn Egner                | 2    | 1007     
 Moron Police                   | 16   | 273      
-Nospūn                         | 17   | 253      
+Nospūn                         | 17   | 261      
 Jean-Luc Ponty                 | 20   | 228      
 Trivium                        | 26   | 202      
 John Mayer                     | 28   | 199      
