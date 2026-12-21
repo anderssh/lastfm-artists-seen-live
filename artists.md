@@ -14,14 +14,14 @@ Last.fm user: [anderssh93](https://www.last.fm/user/anderssh93)
 
 Name                           | Rank | PlayCount
 ------------------------------ | ---- | ---------
-Dream Theater                  | 1    | 1025     
+Dream Theater                  | 1    | 1028     
 AC/DC                          | 3    | 851      
 Metallica                      | 4    | 472      
 Spidergawd                     | 5    | 455      
 In Flames                      | 6    | 447      
 Foo Fighters                   | 7    | 435      
 Seven Spires                   | 9    | 390      
-Haken                          | 11   | 374      
+Haken                          | 11   | 375      
 Ghost                          | 12   | 360      
 Skálmöld                       | 13   | 355      
 Avenged Sevenfold              | 14   | 323      
@@ -78,7 +78,7 @@ Death by Unga Bunga            | 36   | 166
 The Night Flight Orchestra     | 37   | 165      
 Animals as Leaders             | 40   | 158      
 Sylosis                        | 41   | 155      
-Toto                           | 43   | 150      
+Toto                           | 43   | 151      
 Jinjer                         | 44   | 149      
 Red Hot Chili Peppers          | 50   | 143      
 Eivør Pálsdóttir               | 54   | 133      
