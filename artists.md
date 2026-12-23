@@ -14,7 +14,7 @@ Last.fm user: [anderssh93](https://www.last.fm/user/anderssh93)
 
 Name                           | Rank | PlayCount
 ------------------------------ | ---- | ---------
-Dream Theater                  | 1    | 1028     
+Dream Theater                  | 1    | 1037     
 AC/DC                          | 3    | 851      
 Metallica                      | 4    | 472      
 Spidergawd                     | 5    | 455      
@@ -47,7 +47,7 @@ Eminem                         | 52   | 138
 Architects                     | 59   | 129      
 blink-182                      | 60   | 128      
 Lamb of God                    | 63   | 125      
-Opeth                          | 67   | 120      
+Opeth                          | 66   | 121      
 Kaizers Orchestra              | 68   | 119      
 The Good The Bad and The Zugly | 70   | 116      
 Backstreet Girls               | 72   | 113      
@@ -88,8 +88,8 @@ Heilung                        | 57   | 132
 The Police                     | 61   | 126      
 DumDum Boys                    | 62   | 125      
 OnklP & De Fjerne Slektningene | 64   | 123      
-Aktiv Dödshjelp                | 66   | 120      
-Porcupine Tree                 | 69   | 118      
+Aktiv Dödshjelp                | 67   | 120      
+Porcupine Tree                 | 69   | 119      
 Parius                         | 71   | 115      
 Maraton                        | 75   | 109      
 Megadeth                       | 77   | 103      
